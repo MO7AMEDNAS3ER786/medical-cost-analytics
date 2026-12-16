@@ -6,8 +6,5 @@ secondaryBackgroundColor = "#0E2A31"
 textColor = "#E6F4F1"
 font = "sans serif"
 
-[server]
-headless = false
-
 [browser]
 gatherUsageStats = false
